@@ -6,7 +6,7 @@ import About from "./pages/About";
 function MenuMainApp() {
   return (
     <BrowserRouter>
-      <ul>
+      <ul style={{ listStyle: "none", display: "flex", gap: "50px" }}>
         <li>
           <Link to="/" >홈</Link>
         </li>
