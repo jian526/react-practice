@@ -1,0 +1,10 @@
+import { BookItem } from "./BookItem";
+
+export function BookApp(){
+  return(
+    <>
+    <BookItem name="java" price={1000} text={150}/>
+    <BookItem name="javaScript" price={2000} text="기타사항"/>
+    </>
+  );
+}
